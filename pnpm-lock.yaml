@@ -43,8 +43,8 @@ importers:
         specifier: ^4.1.10
         version: 4.1.11(vitest@4.1.11)
       '@wfcd/items':
-        specifier: ^1.1276.51
-        version: 1.1276.51(warframe-worldstate-data@3.20.0)
+        specifier: ^1.1276.52
+        version: 1.1276.52(warframe-worldstate-data@3.21.0)
       fake-indexeddb:
         specifier: ^6.2.5
         version: 6.2.5
@@ -91,8 +91,8 @@ importers:
         specifier: ^4.1.10
         version: 4.1.11(@types/node@26.2.0)(@vitest/coverage-v8@4.1.11)(jsdom@30.0.1)(msw@2.15.0(@types/node@26.2.0)(typescript@6.0.3))(vite@8.2.2(@types/node@26.2.0)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.12))
       warframe-worldstate-data:
-        specifier: ^3.20.0
-        version: 3.20.0
+        specifier: ^3.21.0
+        version: 3.21.0
       wrangler:
         specifier: ^4.123.0
         version: 4.125.0
@@ -1424,8 +1424,8 @@ packages:
   '@vitest/utils@4.1.11':
     resolution: {integrity: sha512-zTCVGpyFsGWBhllOyKlTw/vnr6D9qxsfSDyfbyZmTyjHw5N/VuvzHpHoQjm2ZJzn4RJgx5w4r7V0er69CmLgPQ==}
 
-  '@wfcd/items@1.1276.51':
-    resolution: {integrity: sha512-Lq8vIKaHhuEB2HDA9+6tYmbliNbNCUYHID9xPMqlzRQrYTnFx0dHMRbUmwUTRDHLllPhxtd5QJ0HScEU495bpg==}
+  '@wfcd/items@1.1276.52':
+    resolution: {integrity: sha512-QgeM/dL+laXnYM5TNvN3NpCwbq0k9p8buI03uumvjCcTEeudqAUZWHJ7lAYj4cs4MZXyJfxoqDzZnasEpUAhxg==}
     peerDependencies:
       warframe-worldstate-data: ^3.0.0
 
@@ -2313,8 +2313,8 @@ packages:
     resolution: {integrity: sha512-o8qghlI8NZHU1lLPrpi2+Uq7abh4GGPpYANlalzWxyWteJOCsr/P+oPBA49TOLu5FTZO4d3F9MnWJfiMo4BkmA==}
     engines: {node: '>=18'}
 
-  warframe-worldstate-data@3.20.0:
-    resolution: {integrity: sha512-BCo3TzSF7VhJe6gFm3dOIUaMW2d+TB4jxGnj8r47k5Y+4SkO8K27JW4P8GdA0Ko4to84YXAS4D39PrHfqcQayg==}
+  warframe-worldstate-data@3.21.0:
+    resolution: {integrity: sha512-+xQoSSOpZ0ZwkwYlFcdjaiu6veEemCU0y5hE0wxiv0mqAElEffC2vOOJ8Cnok4sp6iacO2Gdsk1AqhDrYJhWtQ==}
     engines: {node: '>=22'}
 
   webidl-conversions@8.0.1:
@@ -3278,9 +3278,9 @@ snapshots:
       convert-source-map: 2.0.0
       tinyrainbow: 3.1.1
 
-  '@wfcd/items@1.1276.51(warframe-worldstate-data@3.20.0)':
+  '@wfcd/items@1.1276.52(warframe-worldstate-data@3.21.0)':
     dependencies:
-      warframe-worldstate-data: 3.20.0
+      warframe-worldstate-data: 3.21.0
 
   acorn@8.18.0: {}
 
@@ -4134,7 +4134,7 @@ snapshots:
     dependencies:
       xml-name-validator: 5.0.0
 
-  warframe-worldstate-data@3.20.0: {}
+  warframe-worldstate-data@3.21.0: {}
 
   webidl-conversions@8.0.1: {}
 
